@@ -326,7 +326,7 @@ Potential improvements for a production-oriented version include:
 
 **Abhi Tyagi**
 
-- GitHub: [click]([https://github.com/](https://github.com/AbhiTyagi17))
+- GitHub: [click](https://github.com/AbhiTyagi17)
 - LinkedIn: [click](https://www.linkedin.com/in/abhi-tyagi-522324214/)
 
 ---
