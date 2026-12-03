@@ -21,9 +21,9 @@ app.use(express.json());
 app.use("/api/auth", require("./routes/authRoutes"));
 app.use("/api/projects", require("./routes/projectRoutes"));
 
-app.get("/", (req, res) => {
-  res.send("CollabCode Backend is Running");
-});
+// app.get("/", (req, res) => {
+//   res.send("CollabCode Backend is Running");
+// });                              // just a health check ...
 
 // Connect to Database and Start Server
 connectDB()

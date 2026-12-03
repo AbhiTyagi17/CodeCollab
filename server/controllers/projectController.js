@@ -22,7 +22,7 @@ const createProject = async (req, res) => {
       roomCode: generateRoomCode(),
       inviteToken: generateInviteToken(),
       createdBy: req.user.id,
-      collaborators: [req.user.id],
+      collaborators: [],
     });
 
     res.status(201).json(project);
@@ -103,7 +103,7 @@ const executeCode = async (req, res) => {
       output,
       error: "",
       status: "Success",
-      note: "Mock execution - Judge0 can be integrated later",
+      note: "Mock execution - I will integrate Judge0 later",
     });
   } catch (error) {
     res.status(500).json({ message: "Execution failed" });
